@@ -1,0 +1,50 @@
+{
+  "title": "The Glorious Tamil Nadu – 1000 Years Ago",
+  "framework": "SCALE",
+
+  "S": {
+    "subject": "Represent the magnificent Tamil civilization during the Chola Dynasty around 1026 CE. Feature a powerful Chola king in traditional royal attire, Tamil warriors, farmers, merchants, women in traditional silk sarees, temple sculptors, classical musicians and dancers. Include majestic Dravidian temples, ancient stone sculptures, traditional houses, bronze statues and royal architecture."
+  },
+
+  "C": {
+    "composition": "Create an epic panoramic cinematic composition in 16:9 landscape format. Show a magnificent ancient Tamil city from an elevated aerial perspective. In the foreground, depict a lively traditional marketplace with merchants, bullock carts and villagers. In the middle ground, showcase an enormous Chola temple with intricate sculptures and towering architecture. In the background, reveal lush green agricultural fields, coconut trees, the Kaveri River and distant settlements. Maintain realistic scale, visual depth and extraordinary architectural details."
+  },
+
+  "A": {
+    "action": "Capture the vibrant everyday life of ancient Tamil Nadu. Farmers cultivate fertile paddy fields using traditional agricultural methods. Merchants trade silk, spices, pearls and precious stones. Temple artisans carve intricate stone sculptures. Classical dancers perform traditional Tamil dance, musicians play ancient instruments, and a royal procession moves through the temple streets. Show traditional boats transporting goods along the river."
+  },
+
+  "L": {
+    "location": "Thanjavur and the fertile Kaveri River delta, Tamilakam, South India, around 1026 CE.",
+    "environment": "A prosperous ancient Tamil landscape featuring the Brihadeeswarar Temple, traditional Dravidian settlements, ancient water irrigation systems, lush paddy fields, coconut plantations, village streets, traditional markets and historic trading centres."
+  },
+
+  "E": {
+    "aesthetic": "Ultra-realistic historical cinematic reconstruction with extraordinary visual storytelling.",
+    "lighting": "Dramatic golden sunrise illuminating the magnificent temple, warm sunlight, soft atmospheric mist and natural shadows.",
+    "color_palette": "Rich golden yellow, emerald green, royal red, earthy brown, bronze and warm orange.",
+    "architecture": "Authentic Chola-era Dravidian architecture, detailed granite carvings, traditional pillars, temple sculptures and historically inspired structures.",
+    "costume_design": "Authentic ancient Tamil clothing, traditional silk garments, dhotis, jewellery, turbans and royal ornaments.",
+    "mood": "Majestic, glorious, prosperous, culturally rich and historically inspiring.",
+    "visual_quality": "8K ultra-detailed, photorealistic, cinematic lighting, realistic human figures, rich textures, professional historical documentary photography."
+  },
+
+  "negative_prompt": [
+    "Modern buildings",
+    "Cars and motorcycles",
+    "Electricity poles",
+    "Modern clothing",
+    "Modern roads",
+    "Plastic objects",
+    "European castles",
+    "Fantasy architecture",
+    "Science fiction elements",
+    "Modern religious structures",
+    "Distorted human faces",
+    "Unrealistic temple proportions",
+    "Watermarks",
+    "Unwanted text"
+  ],
+
+  "final_instruction": "Generate a breathtaking historical visualization of Tamil Nadu approximately 1000 years ago during the Chola Dynasty. Showcase the greatness of Tamil civilization through its architecture, agriculture, trade, art, culture, people and engineering achievements. Every visual element should create the feeling of travelling back in time to the magnificent world of ancient Tamilakam."
+}

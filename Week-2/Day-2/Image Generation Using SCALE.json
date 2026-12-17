@@ -1,0 +1,86 @@
+
+{
+  "framework": "SCALE",
+  "theme": "Traditional Pongal Celebration in Tamil Nadu",
+
+  "subject": {
+    "main_subject": "A traditional Tamil family celebrating Pongal",
+    "people": [
+      "A Tamil farmer wearing a white dhoti and shirt",
+      "A woman wearing a beautiful traditional Kanchipuram silk saree",
+      "Children dressed in colorful traditional Tamil outfits"
+    ],
+    "key_objects": [
+      "Traditional clay Pongal pot",
+      "Fresh sugarcane stalks",
+      "Turmeric plants",
+      "Banana leaves",
+      "Freshly harvested rice",
+      "Colorful traditional kolam"
+    ]
+  },
+
+  "composition": {
+    "camera_angle": "Wide-angle cinematic shot at eye level",
+    "framing": "Family and Pongal cooking pot in the foreground",
+    "visual_hierarchy": "The overflowing Pongal pot as the central focal point",
+    "background_elements": [
+      "Traditional Tamil village house",
+      "Decorated entrance with mango leaves",
+      "Coconut trees and green agricultural fields"
+    ],
+    "aspect_ratio": "16:9",
+    "image_quality": "Ultra-realistic, 4K, highly detailed"
+  },
+
+  "action": {
+    "primary_action": "The family joyfully celebrates Thai Pongal as the milk and rice boil over from a traditional clay pot",
+    "secondary_actions": [
+      "The woman stirs the sweet Pongal",
+      "The farmer happily raises his hands and celebrates",
+      "Children clap their hands and shout Pongalo Pongal",
+      "Family members offer prayers and gratitude to the Sun God"
+    ],
+    "emotion": "Joy, gratitude, family bonding, prosperity and cultural pride"
+  },
+
+  "location": {
+    "place": "A beautiful traditional village in Tamil Nadu, South India",
+    "environment": "Rural Tamil Nadu farmhouse surrounded by lush green paddy fields",
+    "cultural_elements": [
+      "Traditional Tamil architecture",
+      "Colorful kolam at the house entrance",
+      "Sugarcane decorations",
+      "Traditional brass lamps",
+      "Harvested paddy bundles"
+    ],
+    "time": "Early morning during the Thai Pongal festival",
+    "season": "Tamil harvest season"
+  },
+
+  "aesthetic": {
+    "visual_style": "Photorealistic cinematic cultural photography",
+    "lighting": "Warm golden sunrise lighting",
+    "color_palette": [
+      "Golden yellow",
+      "Leaf green",
+      "Traditional red",
+      "Earthy brown",
+      "Vibrant orange"
+    ],
+    "mood": "Festive, joyful, authentic, warm and traditional",
+    "texture": "Highly detailed silk fabric, clay pot, natural greenery and traditional decorations",
+    "rendering": "Professional DSLR photography, cinematic depth of field, natural skin tones",
+    "negative_prompt": [
+      "Cartoon style",
+      "Artificial-looking faces",
+      "Modern city buildings",
+      "Western clothing",
+      "Blurred faces",
+      "Distorted hands",
+      "Unnatural objects",
+      "Watermarks",
+      "Low resolution"
+    ]
+  }
+}
